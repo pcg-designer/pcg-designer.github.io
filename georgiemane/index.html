@@ -4,45 +4,131 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Georgiemane exploration page – PCG Designer</title>
+<title>Georgiemane exploration page</title>
+<meta name="description" content="Four versions of an exploration page for Georgiemane's three-step routine ad.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:"GM Sunlit";src:url("assets/fonts/gm-sunlit-700.woff2") format("woff2");font-weight:700;font-display:swap}
+:root{--plum:#39223E;--ink:#211D1A;--muted:#6E645B;--peach:#F9E8D8;--cream:#FBF5F0;--rose:#C77E7A;--rose-ink:#924F4B;--line:rgba(57,34,62,.12)}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:#FBF5F0;color:#211D1A;line-height:1.5;padding:48px 20px 64px}
-.wrap{max-width:1040px;margin:0 auto}
-.by{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#92504B}
-h1{font-size:clamp(28px,5vw,40px);line-height:1.15;color:#39223E;margin:10px 0 12px;letter-spacing:-.02em}
-.intro{max-width:62ch;color:#4A4038}
-h2{font-size:20px;color:#39223E;margin:40px 0 6px}
-.sub{color:#6E645B;font-size:15px;margin-bottom:16px;max-width:62ch}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-a.card{display:block;background:#fff;border-radius:18px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 14px 30px -22px rgba(57,34,62,.5);transition:transform .2s}
-a.card:hover{transform:translateY(-3px)}
-a.card:focus-visible{outline:3px solid #C77E7A;outline-offset:3px}
-.card img{display:block;width:100%;aspect-ratio:390/560;object-fit:cover;object-position:top}
-.card div{padding:14px 16px 16px}
-.card b{display:block;color:#39223E}
-.card span{font-size:14px;color:#6E645B}
-footer{margin-top:48px;font-size:14px;color:#6E645B}
+body{font-family:"DM Sans",Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(20px,5vw,48px)}
+h1,h2,h3{font-family:"GM Sunlit","DM Sans",Arial,sans-serif;font-weight:700;color:var(--plum);letter-spacing:-.04em;line-height:1.02}
+
+/* top */
+.top{background:linear-gradient(180deg,#F7E1CF 0%,var(--peach) 55%,var(--cream) 100%);padding:clamp(56px,9vw,96px) 0 clamp(40px,6vw,64px)}
+.eyebrow{display:block;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--rose-ink);margin-bottom:16px}
+h1{font-size:clamp(42px,7.6vw,76px);max-width:14ch}
+.intro{margin-top:20px;font-size:clamp(18px,2.2vw,21px);max-width:52ch}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:28px;list-style:none}
+.flow li{background:#fff;border-radius:99px;padding:9px 16px;font-size:15px;font-weight:600;color:var(--plum);box-shadow:0 8px 20px -16px rgba(57,34,62,.5)}
+.flow li.here{background:var(--plum);color:#fff}
+.flow .arr{background:none;box-shadow:none;padding:0;color:var(--rose)}
+@media (max-width:420px){.flow{gap:6px}.flow li{padding:8px 12px;font-size:14px}}
+.devices{margin-top:18px;font-size:15px;color:var(--muted)}
+
+/* groups */
+.group{padding:clamp(48px,7vw,80px) 0 0}
+.group-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin-bottom:8px}
+.group h2{font-size:clamp(32px,4.6vw,46px)}
+.badge{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--rose-ink)}
+.group-sub{color:var(--muted);font-size:17px;max-width:60ch;margin-bottom:26px}
+.cards{display:grid;gap:20px}
+@media (min-width:720px){.cards{grid-template-columns:1fr 1fr}}
+
+/* product-style card */
+.card{display:flex;flex-direction:column;background:#fff;border-radius:28px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 24px 50px -36px rgba(57,34,62,.55);transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 30px 60px -34px rgba(57,34,62,.6)}
+.card:focus-visible{outline:3px solid var(--rose);outline-offset:4px}
+.shot{position:relative;display:grid;place-items:start center;height:clamp(300px,34vw,380px);padding-top:32px;overflow:hidden;background:radial-gradient(120% 90% at 50% 100%,#F3D6C2 0%,var(--peach) 55%,#FCEFE3 100%)}
+.card.meno .shot{background:radial-gradient(120% 90% at 50% 100%,#EBD3E4 0%,#F5E6EF 55%,#FBF2F6 100%)}
+.phone{width:clamp(178px,19vw,206px);aspect-ratio:390/844;background:#17101D;border-radius:30px 30px 0 0;padding:8px 8px 0;box-shadow:0 30px 50px -24px rgba(57,34,62,.55)}
+.phone img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;border-radius:23px 23px 0 0}
+.body{padding:24px 26px 28px;display:flex;flex-direction:column;gap:10px;flex:1}
+.tag{align-self:flex-start;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--plum);background:var(--peach);border-radius:99px;padding:6px 12px}
+.card.meno .tag{background:#F5E6EF}
+.body h3{font-size:clamp(24px,2.6vw,30px)}
+.body p{color:#4A4038;font-size:16.5px}
+.body q{quotes:"“" "”";font-weight:600;color:var(--plum)}
+.open{margin-top:auto;padding-top:8px;display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--plum)}
+.open span{transition:transform .2s ease}
+.card:hover .open span{transform:translateX(4px)}
+
+.note{padding:clamp(48px,7vw,72px) 0 clamp(56px,8vw,88px);color:var(--muted);font-size:15px;max-width:68ch}
+@media (prefers-reduced-motion:reduce){.card,.open span{transition:none}}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <p class="by">PCG Designer · concept</p>
-  <h1>Georgiemane exploration page</h1>
-  <p class="intro">A page that sits between Georgiemane’s “one simple three-step routine” ad and the kit product page. It teaches first, builds belief with their own study and customer stories, then sends people on to the product page. Every page works on mobile, tablet and desktop.</p>
-  <h2>Version 1: in their current website style</h2>
-  <p class="sub">Their own fonts, colours, photos and wording, laid out as an exploration page.</p>
-  <div class="grid">
-    <a class="card" href="design/v1.html"><img src="thumbs/v1.jpg" alt="" width="260" height="374"><div><b>Three-step hook</b><span>for the “three-step routine” ad</span></div></a>
-    <a class="card" href="design/v1-menopause.html"><img src="thumbs/v1-menopause.jpg" alt="" width="260" height="374"><div><b>Menopause hook</b><span>for their menopause ads</span></div></a>
+
+<header class="top">
+  <div class="wrap">
+    <span class="eyebrow">Georgiemane · exploration page</span>
+    <h1>three steps to your hair comeback.</h1>
+    <p class="intro">A page for people who’ve seen the “one simple three-step routine” ad but aren’t ready to buy yet. It explains the problem and the routine, shows proof, and then sends them to the product page.</p>
+    <ol class="flow" aria-label="where the page sits">
+      <li>the ad</li><li class="arr" aria-hidden="true">→</li>
+      <li class="here">this page</li><li class="arr" aria-hidden="true">→</li>
+      <li>kit product page</li>
+    </ol>
+    <p class="devices">Open any version below. Each one works on phone, tablet and desktop.</p>
   </div>
-  <h2>Version 2: upgraded design</h2>
-  <p class="sub">Same content, with a bolder layout: customer videos, a before/after slider and a results timeline.</p>
-  <div class="grid">
-    <a class="card" href="design/v2.html"><img src="thumbs/v2.jpg" alt="" width="260" height="374"><div><b>Three-step hook</b><span>for the “three-step routine” ad</span></div></a>
-    <a class="card" href="design/v2-menopause.html"><img src="thumbs/v2-menopause.jpg" alt="" width="260" height="374"><div><b>Menopause hook</b><span>for their menopause ads</span></div></a>
-  </div>
-  <footer>Designed by PCG Designer · pcgdesigner.com</footer>
-</div>
+</header>
+
+<main class="wrap">
+  <section class="group" aria-labelledby="g1">
+    <div class="group-head"><h2 id="g1">version 1</h2><span class="badge">their current style</span></div>
+    <p class="group-sub">Built with Georgiemane’s own look: their fonts, colours, photos and wording, laid out as an exploration page.</p>
+    <div class="cards">
+      <a class="card" href="design/v1.html">
+        <div class="shot"><div class="phone"><img src="thumbs/v1.jpg" alt="phone view of version 1, three-step hook" width="390" height="844"></div></div>
+        <div class="body">
+          <span class="tag">three-step hook</span>
+          <h3>for the three-step routine ad</h3>
+          <p>Opens with <q>three steps to your hair comeback.</q> Explains why hair breaks and thins, and how each step helps.</p>
+          <span class="open">Open page <span aria-hidden="true">→</span></span>
+        </div>
+      </a>
+      <a class="card meno" href="design/v1-menopause.html">
+        <div class="shot"><div class="phone"><img src="thumbs/v1-menopause.jpg" alt="phone view of version 1, menopause hook" width="390" height="844"></div></div>
+        <div class="body">
+          <span class="tag">menopause hook</span>
+          <h3>for the menopause ads</h3>
+          <p>Opens with <q>not today, menopause hair.</q> Speaks to hormonal hair changes, which their product page doesn’t cover today.</p>
+          <span class="open">Open page <span aria-hidden="true">→</span></span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section class="group" aria-labelledby="g2">
+    <div class="group-head"><h2 id="g2">version 2</h2><span class="badge">upgraded design</span></div>
+    <p class="group-sub">Same content and brand, with a bolder layout: customer video stories, a before/after slider and a results timeline.</p>
+    <div class="cards">
+      <a class="card" href="design/v2.html">
+        <div class="shot"><div class="phone"><img src="thumbs/v2.jpg" alt="phone view of version 2, three-step hook" width="390" height="844"></div></div>
+        <div class="body">
+          <span class="tag">three-step hook</span>
+          <h3>for the three-step routine ad</h3>
+          <p>The same story as version 1, with their customer videos, a drag-to-compare before and after, and a clearer “when will I see results” timeline.</p>
+          <span class="open">Open page <span aria-hidden="true">→</span></span>
+        </div>
+      </a>
+      <a class="card meno" href="design/v2-menopause.html">
+        <div class="shot"><div class="phone"><img src="thumbs/v2-menopause.jpg" alt="phone view of version 2, menopause hook" width="390" height="844"></div></div>
+        <div class="body">
+          <span class="tag">menopause hook</span>
+          <h3>for the menopause ads</h3>
+          <p>The upgraded design with the menopause opening, and a customer video about her repair and growth routine shown first.</p>
+          <span class="open">Open page <span aria-hidden="true">→</span></span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <p class="note">All wording, numbers, photos and videos come from Georgiemane’s own website and ads.</p>
+</main>
+
 </body>
 </html>
