@@ -131,9 +131,9 @@ h1{margin-top:18px;font-size:clamp(36px,5vw,66px);line-height:1.05;letter-spacin
 .also a{display:inline-flex;align-items:center;min-height:44px;color:var(--rust);font-family:var(--head);font-weight:600;text-underline-offset:3px}
 
 /* steps */
-.wide{display:block;margin-top:clamp(28px,3vw,40px);width:100%;aspect-ratio:21/9;object-fit:cover;object-position:50% 28%;background:#DCE3EB}
 .steps{margin-top:clamp(32px,4vw,48px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:32px 40px}
 .steps li{display:flex;flex-direction:column;gap:10px;color:var(--text)}
+.steps img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;margin-bottom:14px;background:#DCE3EB}
 .steps span{font-family:var(--head);font-weight:500;font-size:56px;line-height:1;color:var(--orange)}
 .steps h3{line-height:1.65}
 
@@ -193,6 +193,9 @@ form .btn{min-height:58px;border:0;cursor:pointer}
 .done strong{font-family:var(--head);font-weight:500;font-size:26px;line-height:1.2;color:var(--navy)}
 .done button{align-self:flex-start;min-height:44px;padding:0 18px;border:1px solid var(--navy);background:#fff;color:var(--navy);font:500 15px var(--head);cursor:pointer}
 footer{margin-top:clamp(56px,7vw,88px);padding-top:24px;border-top:1px solid #34557F;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;font-size:14px;color:#9FB0C6}
+footer a{color:inherit}
+footer>span{max-width:580px}
+footer b{font-weight:300;white-space:nowrap}
 
 /* phone */
 @media (max-width:900px){nav{display:none}}
@@ -218,7 +221,7 @@ footer{margin-top:clamp(56px,7vw,88px);padding-top:24px;border-top:1px solid #34
 <a class="logo" href="#top">Tampa Heating &amp; Air</a>
 <div class="hd">
 <nav aria-label="Page sections"><a href="#services">Services</a><a href="#repair-or-replace">Repair or replace</a><a href="#areas">Areas</a><a href="#faq">FAQ</a></nav>
-<a class="btn navy" href="tel:+18130000000" aria-label="Call Tampa Heating and Air"><svg width="16" height="16" aria-hidden="true"><use href="#ph"/></svg><span><span class="desk">(813) [XXX-XXXX]</span><span class="only">Call</span></span></a>
+<a class="btn navy" href="tel:+18135550142" aria-label="Call Tampa Heating and Air"><svg width="16" height="16" aria-hidden="true"><use href="#ph"/></svg><span><span class="desk">(813) 555-0142</span><span class="only">Call</span></span></a>
 </div>
 </div></header>
 
@@ -230,7 +233,7 @@ footer{margin-top:clamp(56px,7vw,88px);padding-top:24px;border-top:1px solid #34
 <p>Our techs cover South Tampa to Brandon, find the fault on the first visit and give you a written price before any work starts.</p>
 <div class="cta">
 <a class="btn" href="#book">Book a service call</a>
-<a class="btn call" href="tel:+18130000000"><svg width="20" height="20" aria-hidden="true"><use href="#ph"/></svg><span>Call (813) [XXX-XXXX]</span></a>
+<a class="btn call" href="tel:+18135550142"><svg width="20" height="20" aria-hidden="true"><use href="#ph"/></svg><span>Call (813) 555-0142</span></a>
 </div>
 <ul class="trust">
 <li><svg width="16" height="16" color="#F4821F" stroke-width="2.2" aria-hidden="true"><use href="#ok"/></svg>Licensed &amp; insured · FL Lic. #[CAC0000000]</li>
@@ -296,17 +299,16 @@ footer{margin-top:clamp(56px,7vw,88px);padding-top:24px;border-top:1px solid #34
 <div><h3>New Tampa</h3><p>Newer two-story homes where the upstairs often runs hot: often an airflow fix, not a bigger unit.</p></div>
 <div><h3>Seminole Heights</h3><p>Historic bungalows where ductless mini-splits are often the cleanest fit.</p></div>
 </div>
-<p class="also">Also serving [Riverview, Lutz, Town 'n' Country]. Not sure we cover you? <a href="tel:+18130000000">Call and ask: (813) [XXX-XXXX]</a></p>
+<p class="also">Also serving [Riverview, Lutz, Town 'n' Country]. Not sure we cover you? <a href="tel:+18135550142">Call and ask: (813) 555-0142</a></p>
 </div></section>
 
 <section class="white"><div class="wrap">
 <div class="eye">How it works</div>
 <h2>Three steps, no surprises</h2>
-<img class="wide" src="assets/tablet-kitchen.jpg" width="1536" height="1024" loading="lazy" alt="Technician showing a homeowner the written price on a tablet in her kitchen">
 <ol class="steps">
-<li><span>1</span><h3>Book</h3><p>Call or book online and pick an arrival window. You get a text when the tech is on the way.</p></li>
-<li><span>2</span><h3>Diagnose, with a price up front</h3><p>The tech finds the fault, shows you what's wrong and gives a written price before any work starts.</p></li>
-<li><span>3</span><h3>Fix or replace</h3><p>Most repairs are done on the same visit. If replacing makes more sense, you get both options in writing.</p></li>
+<li><img src="assets/step-book.jpg" width="1200" height="800" loading="lazy" alt="Couple at their kitchen table booking on a tablet"><span>1</span><h3>Book</h3><p>Call or book online and pick an arrival window. You get a text when the tech is on the way.</p></li>
+<li><img src="assets/step-diagnose.jpg" width="1024" height="678" loading="lazy" alt="Technician holding red and blue pressure gauges over an AC unit"><span>2</span><h3>Diagnose, with a price up front</h3><p>The tech finds the fault, shows you what's wrong and gives a written price before any work starts.</p></li>
+<li><img src="assets/step-fix.jpg" width="947" height="627" loading="lazy" alt="Technician working on an outdoor AC unit"><span>3</span><h3>Fix or replace</h3><p>Most repairs are done on the same visit. If replacing makes more sense, you get both options in writing.</p></li>
 </ol>
 </div></section>
 
@@ -354,13 +356,13 @@ footer{margin-top:clamp(56px,7vw,88px);padding-top:24px;border-top:1px solid #34
 <h2>Hot house right now? We can be there today.</h2>
 <p class="intro">Tell us what's going on and when suits you. We text to confirm your arrival window within [15] minutes during business hours.</p>
 <ol class="next"><li><b>1</b>You send the form, or call us</li><li><b>2</b>We text your arrival window and the tech's name</li><li><b>3</b>You get a written price before any work starts</li></ol>
-<div class="ring"><div>No cooling at all? Call instead:</div><a href="tel:+18130000000"><svg width="24" height="24" color="#F4821F" aria-hidden="true"><use href="#ph"/></svg><span>(813) [XXX-XXXX]</span></a><small>24/7 for emergencies [if offered]</small></div>
+<div class="ring"><div>No cooling at all? Call instead:</div><a href="tel:+18135550142"><svg width="24" height="24" color="#F4821F" aria-hidden="true"><use href="#ph"/></svg><span>(813) 555-0142</span></a><small>24/7 for emergencies [if offered]</small></div>
 </div>
 <div class="panel">
 <form id="form" aria-label="Book a service call">
 <label>What's going on?<select id="job"><option>AC not cooling</option><option>AC not turning on</option><option>Heat not working</option><option>Tune-up or maintenance</option><option>Replacement quote</option><option>Something else</option></select></label>
 <label>When suits you?<select><option>As soon as possible today</option><option>Tomorrow morning</option><option>Tomorrow afternoon</option><option>Later this week</option></select></label>
-<div class="two"><label>Your name<input type="text" autocomplete="name" placeholder="First and last name"></label><label>Mobile number<input type="tel" autocomplete="tel" placeholder="(813) 000-0000"></label></div>
+<div class="two"><label>Your name<input type="text" autocomplete="name" placeholder="First and last name"></label><label>Mobile number<input type="tel" autocomplete="tel" placeholder="(813) 555-0100"></label></div>
 <label>ZIP code<input type="text" inputmode="numeric" autocomplete="postal-code" placeholder="e.g. 33629"></label>
 <button class="btn" type="submit">Request my visit</button>
 <p class="note">No charge to book. Diagnostic visit $[XX], taken off the bill if you go ahead.</p>
@@ -368,16 +370,16 @@ footer{margin-top:clamp(56px,7vw,88px);padding-top:24px;border-top:1px solid #34
 <div class="done" id="done" role="status" tabindex="-1" hidden>
 <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#1D3C63" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7 12 3.500 3.500L17 9"/></svg>
 <strong>Request received</strong>
-<p>We'll text your arrival window shortly. Need us sooner? Call (813) [XXX-XXXX].</p>
+<p>We'll text your arrival window shortly. Need us sooner? Call (813) 555-0142.</p>
 <button type="button" id="back">Back to the form</button>
 </div>
 </div>
 </div>
-<footer><span>Tampa Heating &amp; Air · [Street address], Tampa, FL [ZIP] · FL Lic. #[CAC0000000]</span><span>Mockup: bracketed items and sample content are placeholders.</span></footer>
+<footer><span>Tampa Heating &amp; Air · 4127 W Bayline Ave, Suite 102, Tampa, FL 33609 · <b>FL Lic. #[CAC0000000]</b></span><span>Mockup: the phone, address, bracketed items and sample content are placeholders. Step 2 and 3 photos: <a href="https://www.flickr.com/photos/12801018@N00/9130027255">KOMUnews</a>, cropped, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</span></footer>
 </div></section>
 </main>
 
-<div class="bar mob"><a class="btn navy" href="tel:+18130000000"><svg width="18" height="18" aria-hidden="true"><use href="#ph"/></svg><span>Call now</span></a><a class="btn" href="#book">Book service</a></div>
+<div class="bar mob"><a class="btn navy" href="tel:+18135550142"><svg width="18" height="18" aria-hidden="true"><use href="#ph"/></svg><span>Call now</span></a><a class="btn" href="#book">Book service</a></div>
 
 <script>
 const $ = s => document.querySelector(s);
